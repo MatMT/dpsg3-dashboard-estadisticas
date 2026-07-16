@@ -2,8 +2,10 @@
 import { useState, useMemo } from "react";
 import salesData from "../data/sales_formatted.json";
 import { Sale } from "../types/sales";
-import PeriodSelector from "../components/PeriodSelector";
 import { filterSalesByPeriod } from "../utils/metrics";
+import PeriodSelector from "../components/PeriodSelector";
+import SummaryCards from "../components/SummaryCards";
+import SalesTable from "../components/SalesTable";
 
 export default function Home() {
   // 1. Selected period state
@@ -33,6 +35,10 @@ export default function Home() {
           <div className="bg-[#1a1d24] border border-gray-800 p-3 sm:p-3.5 rounded-2xl shadow-sm">
             <PeriodSelector period={period} setPeriod={setPeriod} />
           </div>
+
+          <SummaryCards sales={filteredSales} historicalSales={sales} />
+
+          <SalesTable sales={filteredSales} />
         </div>
       </div>
     </div>
