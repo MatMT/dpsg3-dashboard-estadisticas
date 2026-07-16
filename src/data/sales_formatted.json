@@ -6,7 +6,7 @@
     "category": "Soportes & Gadgets",
     "quantity": 1,
     "price": 3.5,
-    "net_profit": 1.57
+    "profit": 1.57
   },
   {
     "id": "e4451b81-d05d-48a6-b0b4-9d192b835017",
@@ -15,7 +15,7 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 5.0,
-    "net_profit": 2.25
+    "profit": 2.25
   },
   {
     "id": "e7420391-6925-4e51-a6d6-547707cc5a15",
@@ -24,7 +24,7 @@
     "category": "Protección & Estuches",
     "quantity": 1,
     "price": 5.0,
-    "net_profit": 2.25
+    "profit": 2.25
   },
   {
     "id": "9949f3d6-a9a3-4a4c-9f19-6b6d17a926ad",
@@ -33,7 +33,7 @@
     "category": "Protección & Estuches",
     "quantity": 1,
     "price": 5.0,
-    "net_profit": 2.25
+    "profit": 2.25
   },
   {
     "id": "e56b5224-4613-46bc-bf03-adf33ff6278d",
@@ -42,7 +42,7 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 5.0,
-    "net_profit": 2.25
+    "profit": 2.25
   },
   {
     "id": "d49f4c81-8911-4c2f-becd-54cf24a977c1",
@@ -51,7 +51,7 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 5.0,
-    "net_profit": 2.25
+    "profit": 2.25
   },
   {
     "id": "6aad012e-b2e1-45fd-aa49-0cdb541cf4f9",
@@ -60,7 +60,7 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 5.0,
-    "net_profit": 2.25
+    "profit": 2.25
   },
   {
     "id": "aa563bf5-a175-4282-9dff-3f2ed9688e6c",
@@ -69,7 +69,7 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 5.0,
-    "net_profit": 2.25
+    "profit": 2.25
   },
   {
     "id": "a5007305-5da0-4f82-b1d2-1727e5beee6e",
@@ -78,7 +78,7 @@
     "category": "S-Pen & Accesorios Samsung",
     "quantity": 1,
     "price": 6.0,
-    "net_profit": 2.7
+    "profit": 2.7
   },
   {
     "id": "578eb20f-fff8-4cd4-a0b6-825cd0f26eec",
@@ -87,7 +87,7 @@
     "category": "S-Pen & Accesorios Samsung",
     "quantity": 1,
     "price": 6.0,
-    "net_profit": 2.7
+    "profit": 2.7
   },
   {
     "id": "ce0a3ba8-8396-45a1-acbc-eb9209208fd3",
@@ -96,7 +96,7 @@
     "category": "S-Pen & Accesorios Samsung",
     "quantity": 1,
     "price": 6.0,
-    "net_profit": 2.7
+    "profit": 2.7
   },
   {
     "id": "0f343e76-b223-4199-90a9-cfc8073bfe7b",
@@ -105,7 +105,7 @@
     "category": "S-Pen & Accesorios Samsung",
     "quantity": 1,
     "price": 6.0,
-    "net_profit": 2.7
+    "profit": 2.7
   },
   {
     "id": "be37d07d-cddc-4b97-bd51-6de83ae01245",
@@ -114,7 +114,7 @@
     "category": "Soportes & Gadgets",
     "quantity": 1,
     "price": 6.91,
-    "net_profit": 3.11
+    "profit": 3.11
   },
   {
     "id": "4bdd2564-eee4-471d-a75a-e4fe7cb1cd55",
@@ -123,7 +123,7 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 7.0,
-    "net_profit": 3.15
+    "profit": 3.15
   },
   {
     "id": "44ad183c-13a1-4041-908c-07984b7fce5e",
@@ -132,7 +132,7 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 8.0,
-    "net_profit": 3.6
+    "profit": 3.6
   },
   {
     "id": "15e6c569-0e23-4458-84e5-e88f46736073",
@@ -141,7 +141,7 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 8.0,
-    "net_profit": 3.6
+    "profit": 3.6
   },
   {
     "id": "9f9ed20a-8e25-4f4c-a588-7fccf95d692a",
@@ -150,7 +150,7 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 8.0,
-    "net_profit": 3.6
+    "profit": 3.6
   },
   {
     "id": "3d937f32-0922-41d2-81c6-9b64ed8fcd1f",
@@ -159,7 +159,7 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 8.0,
-    "net_profit": 3.6
+    "profit": 3.6
   },
   {
     "id": "1c1e1892-34da-41b0-819a-d96322304077",
@@ -168,7 +168,7 @@
     "category": "Protección & Estuches",
     "quantity": 1,
     "price": 9.0,
-    "net_profit": 4.05
+    "profit": 4.05
   },
   {
     "id": "70aa6341-3d82-41f2-b615-43f888b92aaa",
@@ -177,7 +177,7 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 9.0,
-    "net_profit": 4.05
+    "profit": 4.05
   },
   {
     "id": "0a7a0a5c-3a54-4651-95a2-2883dfa9ef54",
@@ -186,7 +186,7 @@
     "category": "Protección & Estuches",
     "quantity": 1,
     "price": 9.0,
-    "net_profit": 4.05
+    "profit": 4.05
   },
   {
     "id": "625e9a93-f647-424e-92cb-ac0c8b5301bc",
@@ -195,7 +195,7 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 12.0,
-    "net_profit": 5.4
+    "profit": 5.4
   },
   {
     "id": "046b938e-1c45-4332-8cc7-61854dd952d5",
@@ -204,7 +204,7 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 12.0,
-    "net_profit": 5.4
+    "profit": 5.4
   },
   {
     "id": "ce4006e8-9aef-46f7-85eb-2b8fb675b9bc",
@@ -213,7 +213,7 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 12.0,
-    "net_profit": 5.4
+    "profit": 5.4
   },
   {
     "id": "f2f10800-ab89-427f-9e1f-7e86affa17cd",
@@ -222,7 +222,7 @@
     "category": "Otros",
     "quantity": 1,
     "price": 15.0,
-    "net_profit": 6.75
+    "profit": 6.75
   },
   {
     "id": "48726f24-3185-4e21-8a06-4aa513c02233",
@@ -231,7 +231,7 @@
     "category": "Otros",
     "quantity": 1,
     "price": 15.45,
-    "net_profit": 6.95
+    "profit": 6.95
   },
   {
     "id": "ae89a8fd-d880-4cad-86ad-910f7ef969d6",
@@ -240,7 +240,7 @@
     "category": "Otros",
     "quantity": 1,
     "price": 17.0,
-    "net_profit": 7.65
+    "profit": 7.65
   },
   {
     "id": "32ff068b-5e07-4bdf-8058-01d1d6078731",
@@ -249,7 +249,7 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 18.0,
-    "net_profit": 8.1
+    "profit": 8.1
   },
   {
     "id": "87ed1d50-130c-449f-b141-e3ac1a958046",
@@ -258,7 +258,7 @@
     "category": "Protección & Estuches",
     "quantity": 1,
     "price": 20.0,
-    "net_profit": 9.0
+    "profit": 9.0
   },
   {
     "id": "1c1f99e0-cd20-4c99-a981-369abe9ba682",
@@ -267,7 +267,7 @@
     "category": "Protección & Estuches",
     "quantity": 1,
     "price": 20.0,
-    "net_profit": 9.0
+    "profit": 9.0
   },
   {
     "id": "49c519a7-0675-4bba-96a6-3105ddb9c969",
@@ -276,7 +276,7 @@
     "category": "Protección & Estuches",
     "quantity": 1,
     "price": 20.0,
-    "net_profit": 9.0
+    "profit": 9.0
   },
   {
     "id": "316fefd1-9ef9-4fde-ba66-5728785764b9",
@@ -285,6 +285,6 @@
     "category": "Apple Pencil & Puntas",
     "quantity": 1,
     "price": 36.0,
-    "net_profit": 16.2
+    "profit": 16.2
   }
 ]

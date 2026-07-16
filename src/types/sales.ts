@@ -5,5 +5,5 @@ export interface Sale {
     category: string;
     quantity: number;
     price: number;
-    net_profit: number;
+    profit: number;
 }
